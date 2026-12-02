@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.9.1 Public Beta / Internal v1.11.3m
+
+- Fixed: presets saved with Save Preset disappeared after closing the onefile EXE. They are now stored in `%APPDATA%\OM3RecipeStudio\user_presets.json`.
+- On first start, presets left by a crashed or force-closed v0.9 run are copied over. Presets from a normally closed v0.9 run cannot be recovered.
+- EXE is no longer UPX-compressed.
+
 ## v0.9 Public Beta / Internal v1.11.3l
 
 - Public Windows onefile beta package.

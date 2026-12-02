@@ -1,8 +1,14 @@
-# OM-3 Recipe Studio v0.9 Public Beta
+# OM-3 Recipe Studio v0.9.1 Public Beta
 
 Independent OM SYSTEM OM-3 Recipe JPG / OM Workspace OES tool for Windows.
 
-Internal build: v1.11.3l_ExportOESDialogEncodingFix
+Internal build: v1.11.3m_UserPresetAppDataFix
+
+## v0.9.1 Fix
+
+- **Save Preset now keeps your presets after the app is closed.** v0.9 stored them in a temporary folder that is deleted on exit; v0.9.1 uses `%APPDATA%\OM3RecipeStudio\user_presets.json`.
+- Presets saved in v0.9 were most likely lost when the app closed and cannot be recovered. Please save them again.
+- 修正：Save Preset 存的預設，關閉程式後會消失。v0.9 存過的預設大多已經無法救回，請在 v0.9.1 重新存一次。
 
 ## What This Is
 
@@ -50,12 +56,12 @@ See the PDF attached in the GitHub Release:
 
 Download the Windows ZIP from GitHub Releases:
 
-- `OM3_Recipe_Studio_v0_9_Public_Beta_Windows.zip`
+- `OM3_Recipe_Studio_v0_9_1_Public_Beta_Windows.zip`
 
 SHA256:
 
 ```text
-B2312BE63651A46E938B9311886E3329FAF0B9B8D52AA6B301B56980609D8A43  OM3_Recipe_Studio_v0_9_Public_Beta_Windows.zip
+43596BB3F818082F0F08640CB197668E8EDD4D1BA61FBDF9D2198C387442D1A6  OM3_Recipe_Studio_v0_9_1_Public_Beta_Windows.zip
 ```
 
 ## Bug Reports
