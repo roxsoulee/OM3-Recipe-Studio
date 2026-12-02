@@ -1,8 +1,16 @@
-# OM-3 Recipe Studio v0.9.3 Public Beta
+# OM-3 Recipe Studio 0.9.4 Public Beta
 
 Independent OM SYSTEM OM-3 Recipe JPG / OM Workspace OES tool for Windows.
 
-Internal build: v1.11.4_ImportFixes
+Build: 1.11.5
+
+## 0.9.4 Changes
+
+- Main window fits and centres on the screen (it ran off smaller laptop screens).
+- Dialogs open centred on the app instead of the top-left corner; the import result window no longer stays blank while a large preview renders.
+- One name and version: "OM-3 Recipe Studio 0.9.4". The EXE is now **`OM3RecipeStudio.exe`** (was `OM3ManualRecipeBuilder.exe`); presets and settings are kept.
+- The ZIP includes `LICENSE.txt` (terms of use: free to use, share and modify, not for sale) and `THIRD_PARTY_NOTICES.txt`.
+- 修正：主視窗會配合螢幕大小並置中；對話框改在程式中央開啟；匯入視窗不再空白。EXE 改名為 `OM3RecipeStudio.exe`，設定與預設都會保留。
 
 ## v0.9.3 Fixes
 
@@ -71,12 +79,12 @@ See the PDF attached in the GitHub Release:
 
 Download the Windows ZIP from GitHub Releases:
 
-- `OM3_Recipe_Studio_v0_9_3_Public_Beta_Windows.zip`
+- `OM3_Recipe_Studio_v0_9_4_Public_Beta_Windows.zip`
 
 SHA256:
 
 ```text
-3715464F4C48D456B61C074BC1EE277907D3221037269C0BDE0377365F0E9B46  OM3_Recipe_Studio_v0_9_3_Public_Beta_Windows.zip
+7D49579B72559FD08C0456533CCADBFEA7807C1DF646F3F7F4D8C2963B69D6B5  OM3_Recipe_Studio_v0_9_4_Public_Beta_Windows.zip
 ```
 
 ## Bug Reports
@@ -95,4 +103,6 @@ Copyright 2026 ROXSOUL LEE. All rights reserved.
 
 This tool is not affiliated with, endorsed by, or supported by OM Digital Solutions, OM SYSTEM, Olympus, or OM Workspace.
 
-No open-source license is granted for this binary-only public beta.
+Free to use, share and modify (not for sale) under the terms in [LICENSE.txt](LICENSE.txt). The source code is not published with this release.
+
+Open-source components inside the EXE and their licences: [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt).

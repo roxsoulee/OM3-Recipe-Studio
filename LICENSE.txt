@@ -1,0 +1,73 @@
+OM-3 Recipe Studio - Terms of Use
+=================================
+
+Copyright (c) 2026 ROXSOUL LEE. All rights reserved.
+
+OM-3 Recipe Studio ("the Software") is distributed as a free Windows program,
+without source code. By downloading or using it you agree to these terms.
+
+1. Use
+   You may download, install and use the Software free of charge, for personal
+   or commercial photography work.
+
+2. Your files
+   Recipe JPG files, OM Workspace .oes files, presets and other files you
+   create with the Software belong to you. The author claims no rights in them.
+
+3. Sharing and modified versions
+   You may share the Software, original or modified, free of charge. The
+   official release is on the GitHub page
+   (https://github.com/roxsoulee/OM3-Recipe-Studio); please link to it when
+   you can. If you share a modified version:
+   - say clearly that it is modified and is not the official release, and do
+     not present it as made or supported by the author;
+   - include this LICENSE.txt and THIRD_PARTY_NOTICES.txt with it.
+   The author is not responsible for versions changed by others.
+   You may not sell the Software or a modified version, or bundle either with
+   paid products.
+
+4. Study and reverse engineering
+   You may study, decompile, disassemble and reverse engineer the Software,
+   for example to understand the recipe JPG and .oes formats or to build your
+   own tools.
+
+5. Third-party components
+   The Software contains open-source components (Python, Tcl/Tk, Pillow, NumPy,
+   platformdirs, the PyInstaller bootloader and others). They are licensed
+   under their own terms, listed in THIRD_PARTY_NOTICES.txt. Nothing in these
+   terms limits your rights under those licences.
+
+6. Not affiliated
+   The Software is an independent tool. It is not affiliated with, endorsed by,
+   or supported by OM Digital Solutions, OM SYSTEM, Olympus or OM Workspace.
+   Product names are used only to describe compatibility.
+
+7. No warranty
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+   NON-INFRINGEMENT. The preview is an approximation. Check any recipe on your
+   camera before relying on it. You are responsible for loading recipe files
+   into your camera.
+
+8. Limitation of liability
+   To the extent permitted by law, the author is not liable for any damages
+   arising from the use of, or inability to use, the Software, including loss
+   of data, camera settings or photographs.
+
+9. Changes
+   Later versions may come with different terms. The terms included with a
+   version apply to that version.
+
+-------------------------------------------------------------------------------
+
+OM-3 Recipe Studio 使用條款（中文摘要；如有歧義，以上方英文為準）
+
+1. 可以免費下載、安裝、使用，個人或商業攝影都可以。
+2. 用本程式做出的 Recipe JPG、.oes、預設等檔案屬於你自己，作者不主張任何權利。
+3. 可以免費分享本程式，原版或修改版都可以，建議盡量附上官方 GitHub 頁面連結。分享修改版時，要清楚註明是修改版、不是官方版本，不可說成是作者製作或支援的，並附上 LICENSE.txt 和 THIRD_PARTY_NOTICES.txt。他人修改的版本，作者不負責。不可販售原版或修改版，也不可和付費產品綁售。
+4. 可以研究、反組譯、逆向工程本程式，例如了解 Recipe JPG 和 .oes 格式，或做自己的工具。
+5. 程式內含開源元件（Python、Tcl/Tk、Pillow、NumPy、platformdirs、PyInstaller bootloader 等），各依自己的授權條款，詳見 THIRD_PARTY_NOTICES.txt；本條款不限制你在那些授權下的權利。
+6. 本程式是獨立工具，與 OM Digital Solutions、OM SYSTEM、Olympus、OM Workspace 無關，也未獲其背書或支援。
+7. 本程式「依現狀」提供，不做任何保證。預覽僅供參考，載入相機前請自行確認；將配方載入相機由使用者自行負責。
+8. 在法律允許的範圍內，作者不對使用或無法使用本程式造成的任何損害負責，包括資料、相機設定或照片的損失。
+9. 之後的版本可能附不同條款，各版本以該版本附的條款為準。

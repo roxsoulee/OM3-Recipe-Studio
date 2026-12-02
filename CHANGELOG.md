@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.9.4 Public Beta / Build 1.11.5
+
+- Main window sized to the monitor work area and centred (no longer clipped on 1440x900 screens).
+- Message, Yes/No, text-input, Export Recipe JPG and Recipe JPG import dialogs open centred on the app.
+- Import result window is painted before a pending preview render.
+- One product name/version; EXE renamed to OM3RecipeStudio.exe; version info updated.
+- LICENSE.txt and THIRD_PARTY_NOTICES.txt added; unused optional packages excluded from the EXE.
+
 ## v0.9.3 Public Beta / Internal v1.11.4
 
 - Fixed: Open Recipe JPG could read values from JPEG segments after a short EXIF block and treat an edited JPG as a recipe.
