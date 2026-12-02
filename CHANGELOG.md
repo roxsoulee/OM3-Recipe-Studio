@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.9.3 Public Beta / Internal v1.11.4
+
+- Fixed: Open Recipe JPG could read values from JPEG segments after a short EXIF block and treat an edited JPG as a recipe.
+- Fixed: Mono OES import read Sharpness as 0 when `Clearly` was present but empty.
+- Import result window: wrapping file name, 10 pt text, scrollable content, Close pinned at the bottom.
+- Save / Delete Preset: the in-memory list is restored when the preset file cannot be written.
+
 ## v0.9.2 Public Beta / Internal v1.11.3n
 
 - Fixed: Color OES export always wrote Sharpness 0, losing Clarity.

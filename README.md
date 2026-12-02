@@ -1,8 +1,16 @@
-# OM-3 Recipe Studio v0.9.2 Public Beta
+# OM-3 Recipe Studio v0.9.3 Public Beta
 
 Independent OM SYSTEM OM-3 Recipe JPG / OM Workspace OES tool for Windows.
 
-Internal build: v1.11.3n_OESClarityExportFix
+Internal build: v1.11.4_ImportFixes
+
+## v0.9.3 Fixes
+
+- Open Recipe JPG no longer reads a recipe from edited JPGs that have none (values are read only from the camera's EXIF block).
+- Mono OES import keeps Sharpness when `Clearly` is empty.
+- Import result window: long file names wrap, larger text, scrolls when needed, Close always visible.
+- Save / Delete Preset: a failed file write no longer leaves an unsaved change in the preset list.
+- 修正：編輯過的 JPG 不會再被誤讀成配方；黑白 OES 的 Sharpness 正確讀取；匯入視窗更好讀；預設寫檔失敗時清單不變。
 
 ## v0.9.2 Fixes
 
@@ -63,12 +71,12 @@ See the PDF attached in the GitHub Release:
 
 Download the Windows ZIP from GitHub Releases:
 
-- `OM3_Recipe_Studio_v0_9_2_Public_Beta_Windows.zip`
+- `OM3_Recipe_Studio_v0_9_3_Public_Beta_Windows.zip`
 
 SHA256:
 
 ```text
-D2F00EB235D19E40A0F1084BB81F37F1CD507B38797B7BD9276EB75D56876FC7  OM3_Recipe_Studio_v0_9_2_Public_Beta_Windows.zip
+3715464F4C48D456B61C074BC1EE277907D3221037269C0BDE0377365F0E9B46  OM3_Recipe_Studio_v0_9_3_Public_Beta_Windows.zip
 ```
 
 ## Bug Reports
