@@ -1,5 +1,13 @@
 # Changelog
 
+## v0.9.2 Public Beta / Internal v1.11.3n
+
+- Fixed: Color OES export always wrote Sharpness 0, losing Clarity.
+- OES import: out-of-range values are clamped and listed; files without a Color / Mono section show a clear message.
+- OES import / export windows are centered on the app's screen; shorter export title.
+- Recipe JPGs without Sharpness / Clarity: asked once before export (not again after Yes, editing, reset or preset).
+- WB display: OM-3 unchanged; other or unknown camera models marked as not verified.
+
 ## v0.9.1 Public Beta / Internal v1.11.3m
 
 - Fixed: presets saved with Save Preset disappeared after closing the onefile EXE. They are now stored in `%APPDATA%\OM3RecipeStudio\user_presets.json`.

@@ -1,8 +1,15 @@
-# OM-3 Recipe Studio v0.9.1 Public Beta
+# OM-3 Recipe Studio v0.9.2 Public Beta
 
 Independent OM SYSTEM OM-3 Recipe JPG / OM Workspace OES tool for Windows.
 
-Internal build: v1.11.3m_UserPresetAppDataFix
+Internal build: v1.11.3n_OESClarityExportFix
+
+## v0.9.2 Fixes
+
+- **Color OES export now keeps Clarity.** v0.9 / v0.9.1 always wrote Sharpness 0 to Color `.oes` files. Re-export Color `.oes` files made with those versions if Clarity matters.
+- OES import clamps out-of-range values and lists what was adjusted; incomplete `.oes` files show a clear message.
+- Recipe JPGs without a Sharpness / Clarity value: asked once before export.
+- 修正：彩色 OES 匯出會正確寫入 Clarity（v0.9／v0.9.1 一律寫 0，請重新匯出）。
 
 ## v0.9.1 Fix
 
@@ -56,12 +63,12 @@ See the PDF attached in the GitHub Release:
 
 Download the Windows ZIP from GitHub Releases:
 
-- `OM3_Recipe_Studio_v0_9_1_Public_Beta_Windows.zip`
+- `OM3_Recipe_Studio_v0_9_2_Public_Beta_Windows.zip`
 
 SHA256:
 
 ```text
-43596BB3F818082F0F08640CB197668E8EDD4D1BA61FBDF9D2198C387442D1A6  OM3_Recipe_Studio_v0_9_1_Public_Beta_Windows.zip
+D2F00EB235D19E40A0F1084BB81F37F1CD507B38797B7BD9276EB75D56876FC7  OM3_Recipe_Studio_v0_9_2_Public_Beta_Windows.zip
 ```
 
 ## Bug Reports
