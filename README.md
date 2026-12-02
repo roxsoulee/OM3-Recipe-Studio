@@ -1,8 +1,15 @@
-# OM-3 Recipe Studio 0.9.4 Public Beta
+# OM-3 Recipe Studio 0.9.5 Public Beta
 
 Independent OM SYSTEM OM-3 Recipe JPG / OM Workspace OES tool for Windows.
 
-Build: 1.11.5
+Build: 1.11.6
+
+## 0.9.5 Changes
+
+- Privacy fix: exported Recipe JPGs no longer carry the author's camera body, internal and lens serial numbers (they came from the built-in template photos). Only those EXIF fields changed. Recipe JPGs exported with 0.9.4 or earlier still contain them; export again with 0.9.5 if you shared them.
+- Credits: some built-in monochrome presets are based on the OM-3 monochrome recipes published by [megapixelroad.com](https://megapixelroad.com/).
+- 隱私修正：匯出的 Recipe JPG 不再帶有作者的相機機身、內部與鏡頭序號（來自內建模板照片）。0.9.4 以前匯出的檔案仍帶有序號，如曾分享可用 0.9.5 重新匯出。
+- 來源註明：部分內建黑白預設參考 megapixelroad.com 公開的 OM-3 黑白配方。
 
 ## 0.9.4 Changes
 
@@ -79,12 +86,12 @@ See the PDF attached in the GitHub Release:
 
 Download the Windows ZIP from GitHub Releases:
 
-- `OM3_Recipe_Studio_v0_9_4_Public_Beta_Windows.zip`
+- `OM3_Recipe_Studio_v0_9_5_Public_Beta_Windows.zip`
 
 SHA256:
 
 ```text
-7D49579B72559FD08C0456533CCADBFEA7807C1DF646F3F7F4D8C2963B69D6B5  OM3_Recipe_Studio_v0_9_4_Public_Beta_Windows.zip
+865B68A721A79854B6BF11246EA0EF2A9C11E3589C7B90BADBFCA29AE9E71890  OM3_Recipe_Studio_v0_9_5_Public_Beta_Windows.zip
 ```
 
 ## Bug Reports

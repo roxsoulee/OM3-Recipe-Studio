@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.9.5 Public Beta / Build 1.11.6
+
+- Camera body, internal and lens serial numbers blanked in the bundled template and sample JPGs (same length, no offsets moved); exported Recipe JPGs no longer carry them.
+- README credits megapixelroad.com for the monochrome presets the built-in ones are based on.
+
 ## 0.9.4 Public Beta / Build 1.11.5
 
 - Main window sized to the monitor work area and centred (no longer clipped on 1440x900 screens).
